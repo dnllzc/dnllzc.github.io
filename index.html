@@ -1,472 +1,205 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Danilo Lazić | DevOps Engineer | System Administrator</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="description" content="Portfolio of Danilo Lazić — software developer, DevOps engineer and system administrator.">
+  <title>Danilo Lazić | Software Developer · DevOps · Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Danilo Lazić home">DL<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero" style="border-top:0">
+        <div class="eyebrow">Software Developer · DevOps Engineer · System Administrator</div>
+        <h1>Danilo Lazić<span style="color:var(--accent)">.</span></h1>
+        <h2>Building, securing and maintaining systems.</h2>
+        <p class="hero-copy">Computer Science graduate and MSc student focused on software development, DevOps, Linux administration and IT security. I enjoy working across the stack — from infrastructure and automation to application development.</p>
+        <div class="actions">
+          <a class="button button-primary" href="Danilo_Resume.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/dnllzc" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/danilo-lazi%C4%87-337051267/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span>Koper, Slovenia</span>
+          <span>Computer Science MSc</span>
+          <span>Software & infrastructure</span>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-heading"><span class="section-number">01 /</span><h2>About</h2></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I'm a Computer Science graduate currently pursuing a Master's degree at the University of Primorska. My main interests are Linux infrastructure, system administration, software development and IT security.</p>
+            <p>I've been programming since 2015 and have practical experience managing Linux-based servers, configuring network services, troubleshooting systems and developing software. During freelance work, I built a Bash-based Anti-DDoS system designed to protect servers against attacks of up to 30 Gbit/s.</p>
+            <p>I'm interested in understanding how systems work end to end — and making them reliable, secure and maintainable.</p>
+          </div>
+          <aside class="about-note">
+            <strong>Current focus</strong>
+            <p>Linux and server administration, infrastructure automation, networking, security, and building practical software solutions.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-heading"><span class="section-number">02 /</span><h2>Technical skills</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><h3>Infrastructure</h3><div class="tags"><span class="tag">Linux</span><span class="tag">Docker</span><span class="tag">Vagrant</span><span class="tag">KVM</span><span class="tag">VirtualBox</span><span class="tag">VMware</span><span class="tag">HAProxy</span><span class="tag">Keepalived</span><span class="tag">Zabbix</span><span class="tag">SaltStack</span><span class="tag">DHCP / DNS / LDAP / Mail</span></div></article>
+          <article class="skill-card"><h3>Security & Networking</h3><div class="tags"><span class="tag">iptables</span><span class="tag">NFTables</span><span class="tag">Suricata IDS</span><span class="tag">tcpdump</span><span class="tag">WAF</span><span class="tag">OpenVPN</span><span class="tag">Keycloak</span><span class="tag">Anti-DDoS</span><span class="tag">Hardening</span><span class="tag">WSTG</span></div></article>
+          <article class="skill-card"><h3>Programming</h3><div class="tags"><span class="tag">Bash / Shell</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C / C++</span><span class="tag">C#</span><span class="tag">JavaScript</span><span class="tag">Perl</span></div></article>
+          <article class="skill-card"><h3>Web development</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Redux</span><span class="tag">React Router</span><span class="tag">WordPress</span></div></article>
+          <article class="skill-card"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">PostgreSQL</span></div></article>
+          <article class="skill-card"><h3>Systems & Tools</h3><div class="tags"><span class="tag">Ubuntu</span><span class="tag">Debian</span><span class="tag">CentOS</span><span class="tag">Kali Linux</span><span class="tag">Windows</span><span class="tag">Git</span><span class="tag">VS Code</span><span class="tag">Unity</span><span class="tag">Vuforia Engine</span></div></article>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-heading"><span class="section-number">03 /</span><h2>Experience</h2></div>
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="date">Feb 2026 – Apr 2026<br>Remote · New York, USA</div>
+            <div><h3>IT Support Specialist</h3><div class="org">Freelance</div><ul><li>Resolved Level 2/3 support tickets for employees.</li><li>Handled bug fixes and website optimization.</li></ul></div>
+          </article>
+          <article class="timeline-card">
+            <div class="date">Mar 2021 – Sep 2021<br>Remote · Belgrade, Serbia</div>
+            <div><h3>System Administrator</h3><div class="org">Freelance</div><ul><li>Managed Linux servers and security configurations; supported private clients in offensive and defensive security work.</li><li>Built a Bash/iptables Anti-DDoS system effective up to 30 Gbit/s (updated Nov 2024).</li></ul></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-heading"><span class="section-number">04 /</span><h2>Selected projects</h2></div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT 01</span><span aria-hidden="true">↗</span></div>
+            <h3>Anti-DDoS System</h3><div class="project-stack">Bash · iptables</div>
+            <p>Built during freelance work to protect a company's servers under frequent DDoS attacks. The system was designed to handle attacks of up to 30 Gbit/s.</p>
+            <a class="project-link" href="https://github.com/dnllzc/MultiScriptByDaLaZ/blob/master/MultiScriptByDaLaZ" target="_blank" rel="noopener">View source code <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT 02</span><span aria-hidden="true">⌁</span></div>
+            <h3>Internet Infrastructure & Services</h3><div class="project-stack">Debian · HAProxy · Keepalived · Zabbix</div>
+            <p>Deployed DHCP, DNS, Mail and LDAP services, then built high-availability load balancing and Zabbix monitoring with custom alerts.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT 03</span><span aria-hidden="true">⌁</span></div>
+            <h3>IT Security Lab</h3><div class="project-stack">OpenVPN · NFTables · Suricata · Keycloak</div>
+            <p>Configured Road Warrior VPN access and network filtering, worked with intrusion detection and WSTG testing, and hardened Keycloak SSO with brute-force detection.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT 04</span><span aria-hidden="true">↗</span></div>
+            <h3>DoS Detection Tool</h3><div class="project-stack">Java · Shell · tcpdump</div>
+            <p>Developed a traffic analysis tool that captures packets with tcpdump and flags potential attacks using Bollinger Bands and standard deviation.</p>
+            <a class="project-link" href="https://github.com/dnllzc/dos-protection/" target="_blank" rel="noopener">View source code <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT 05</span><span aria-hidden="true">↗</span></div>
+            <h3>Shifting Tides</h3><div class="project-stack">Unity · Netcode for GameObjects</div>
+            <p>A team-developed multiplayer card game created during my Erasmus+ exchange. I implemented card-based mechanics and real-time interaction.</p>
+            <a class="project-link" href="https://github.com/cupetre/ShiftingTides2" target="_blank" rel="noopener">View project <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">PROJECT 06</span><span aria-hidden="true">↗</span></div>
+            <h3>Prava Žena Website</h3><div class="project-stack">WordPress · Website optimization</div>
+            <p>Built the website for a humanitarian association and improved caching and security.</p>
+            <a class="project-link" href="https://prava-zena.com" target="_blank" rel="noopener">Visit website <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="section-heading"><span class="section-number">05 /</span><h2>Education & involvement</h2></div>
+        <div class="two-column">
+          <div class="education-list">
+            <article class="education-card"><span class="date">Oct 2026 – Present</span><h3>MSc Computer Science</h3><p>University of Primorska · Koper, Slovenia</p></article>
+            <article class="education-card"><span class="date">Oct 2022 – Aug 2026</span><h3>BSc Computer Science</h3><p>University of Primorska · Koper, Slovenia<br>Thesis: Evaluation of ML and DL models for DDoS attack detection on real-world data.</p></article>
+            <article class="education-card"><span class="date">Feb 2025 – Jul 2025</span><h3>Erasmus+ Exchange · Informatics Security</h3><p>University of Coimbra (ISEC) · Portugal<br>IT Security, DevOps and Game Design.</p></article>
+            <article class="education-card"><span class="date">Sep 2018 – Jun 2022</span><h3>Sound Design – Music Production</h3><p>High Music School “Stevan Hristić” · Kruševac, Serbia</p></article>
+          </div>
+          <div class="roles-list">
+            <article class="role-card"><h3>IT Coordinator</h3><div class="org">ESN Primorska · May 2026 – Present</div><p>Previously an Event Team member (Feb 2026 – May 2026).</p></article>
+            <article class="role-card"><h3>Student Tutor</h3><div class="org">University of Primorska · Oct 2023 – Present</div></article>
+            <article class="role-card"><h3>Core Team Member</h3><div class="org">Google Developer Group on Campus / Student Clubs, UP · Oct 2023 – Sep 2025</div><p>Technical coordinator responsible for tech support, event planning and delivery.</p></article>
+            <article class="role-card"><h3>Assistant Manager & Website Developer</h3><div class="org">“Prava Žena” Association · Sep 2020 – Present</div><p>Organized humanitarian fundraisers for children’s medical treatment; built and maintained the association’s WordPress website, including caching and security improvements.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="workflow">
+        <div class="section-heading"><span class="section-number">06 /</span><h2>AI-assisted workflow</h2></div>
+        <div class="workflow">
+          <p>I use AI coding agents and LLM-assisted tools as part of my development and operations workflow, with an emphasis on review, testing and controlled implementation.</p>
+          <ul>
+            <li>Prompt and context design, and task decomposition.</li>
+            <li>Reviewing and refining AI-generated implementations and refactoring.</li>
+            <li>AI-generated unit and integration tests.</li>
+            <li>LLM-assisted automation of scripting and operations tasks.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="languages">
+        <div class="section-heading"><span class="section-number">07 /</span><h2>Languages</h2></div>
+        <div class="language-row">
+          <span class="language">Serbian · Native</span><span class="language">English · C2</span><span class="language">Slovene · B2</span><span class="language">Portuguese · A1</span>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact-box">
+          <div><h2>Let's get in touch.</h2><p>Have an opportunity, a project or just want to connect?</p></div>
+          <div class="actions">
+            <a class="button button-primary" href="mailto:dlazicpp@gmail.com">Email me ↗</a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/danilo-lazi%C4%87-337051267/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+      </section>
     </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </header>
-    <!-- End header -->
+  </main>
 
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Danilo Lazić</h1>
-            <h2>DevOps Engineer | System Administrator | Developer</h2>
-            <a href="Rezume-18.pdf" class="btn-rounded-white">Download Resume</a>
-        </div>
-        <!-- End #lead-content -->
-        <div id="lead-overlay"></div>
-        <div id="lead-down">
-            <span><i class="fa fa-chevron-down" aria-hidden="true"></i></span>
-        </div>
-        <!-- End #lead-down -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Danilo Lazić</span>
+      <div class="socials">
+        <a href="https://github.com/dnllzc" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://gitlab.com/dnllzc" target="_blank" rel="noopener">GitLab</a>
+        <a href="https://www.linkedin.com/in/danilo-lazi%C4%87-337051267/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
-    <!-- End #lead -->
+  </footer>
 
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">About Me</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        Final-year Computer Science student with <b>10 years of programming experience</b> and a strong foundation in <b>DevOps, System Administration, and Software Development</b>. 
-                        Passionate about backend development, modern infrastructure tools, and scalable system design. Seeking opportunities to apply and expand my skills.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #about -->
-
-    <div id="skills">
-    <h2 class="heading">Skills</h2>
-    <div class="skills-container">
-        <div class="skill-group">
-            <h3>DevOps & Cloud</h3>
-            <div class="skill-items">
-                <span class="skill-item">Docker</span>
-                <span class="skill-item">Vagrant</span>
-                <span class="skill-item">KVM</span>
-                <span class="skill-item">OpenVPN</span>
-                <span class="skill-item">HAProxy</span>
-                <span class="skill-item">Zabbix</span>
-                <span class="skill-item">Keycloak</span>
-            </div>
-        </div>
-        
-        <div class="skill-group">
-            <h3>Security</h3>
-            <div class="skill-items">
-                <span class="skill-item">iptables</span>
-                <span class="skill-item">Suricata IDS</span>
-                <span class="skill-item">WAF</span>
-                <span class="skill-item">Anti-DDoS</span>
-                <span class="skill-item">server hardening</span>
-            </div>
-        </div>
-        
-        <div class="skill-group">
-            <h3>Languages</h3>
-            <div class="skill-items">
-                <span class="skill-item">Bash/Shell</span>
-                <span class="skill-item">Python</span>
-                <span class="skill-item">Java</span>
-                <span class="skill-item">C</span>
-                <span class="skill-item">C++</span>
-                <span class="skill-item">C#</span>
-                <span class="skill-item">JavaScript</span>
-                <span class="skill-item">Perl</span>
-                <span class="skill-item">SaltStack</span>
-            </div>
-        </div>
-        
-        <div class="skill-group">
-            <h3>Frameworks</h3>
-            <div class="skill-items">
-                <span class="skill-item">Express</span>
-                <span class="skill-item">Node.js</span>
-                <span class="skill-item">React</span>
-            </div>
-        </div>
-        
-        <div class="skill-group">
-            <h3>Databases</h3>
-            <div class="skill-items">
-                <span class="skill-item">MySQL</span>
-                <span class="skill-item">MariaDB</span>
-                <span class="skill-item">PostgreSQL</span>
-            </div>
-        </div>
-        
-        <div class="skill-group">
-            <h3>Tools</h3>
-            <div class="skill-items">
-                <span class="skill-item">Git</span>
-                <span class="skill-item">VS Code</span>
-                <span class="skill-item">VirtualBox</span>
-                <span class="skill-item">VMware</span>
-                <span class="skill-item">Unity</span>
-            </div>
-        </div>
-        
-        <div class="skill-group">
-            <h3>Systems</h3>
-            <div class="skill-items">
-                <span class="skill-item">Windows</span>
-                <span class="skill-item">Ubuntu</span>
-                <span class="skill-item">CentOS</span>
-                <span class="skill-item">Debian</span>
-                <span class="skill-item">Kali Linux</span>
-            </div>
-        </div>
-    </div>
-</div>
-    <!-- End #skills -->
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-            <div data-date="February 2026 – April 2026 <br>Remote - New York, USA">
-                <h3>IT Support Specialist</h3>
-                <h4>Freelance</h4>
-                <p>
-                    - Level 2 and Level 3 IT Support
-                    - Solving tickets and providing support to employees
-                    - Bug fixing on code and site optimization
-                </p>
-            </div>
-            
-            <div data-date="October 2024 – September 2025 <br>Koper, Slovenia">
-                <h3>Tech Coordinator</h3>
-                <h4>Google Developer Group On Campus - UP</h4>
-                <p>
-                    - Providing technical support and event organization/planning
-                </p>
-            </div>
-            
-            <div data-date="October 2023 – September 2024 <br>Koper, Slovenia">
-                <h3>Technical Coordinator</h3>
-                <h4>Google Developer Student Clubs</h4>
-                <p>
-                    
-                </p>
-            </div>
-            
-            <div data-date="March 2021 – September 2021 <br>Remote – Belgrade, Serbia">
-                <h3>System Administrator</h3>
-                <h4>Freelance</h4>
-                <p>
-                    - Managed Linux-based servers and security configurations<br>
-                    - Created a Bash-based Anti-DDoS system effective up to <b>30 GBit/s</b><br>
-                    - Acted as both White Hat and Red Hat team for a private client
-                </p>
-            </div>
-
-            <div data-date="September 2020 – Present <br>Kruševac, Serbia">
-                <h3>Assistant Manager</h3>
-                <h4>Udruženje građana "Prava Žena"</h4>
-                <p>
-                    - Organized humanitarian events to fundraise for children's medical treatments
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>University of Primorska</h3>
-            <span class="education-date">Oct 2026 - </span>
-            <h4>Master of Science in Computer Science</h4>
-        </div>
-        
-        <div class="education-block">
-            <h3>University of Primorska</h3>
-            <span class="education-date">Oct 2022 - Aug 2026</span>
-            <h4>Bachelor of Science in Computer Science</h4>
-        </div>
-
-        <div class="education-block">
-            <h3>University of Coimbra - ISEC</h3>
-            <span class="education-date">Feb 2025 - Jul 2025</span>
-            <h4>Erasmus+ Exchange, Informatics Security - IT Security, DevOps, Game Design</h4>
-        </div>
-
-        <div class="education-block">
-            <h3>High Music School "Stevan Hristić"</h3>
-            <span class="education-date">Sep 2018 - Jun 2022</span>
-            <h4>Sound Design - Music Production</h4>
-        </div>
-    </div>
-    <!-- End #education -->
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/thesisbsc.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Bachelor Thesis Project</h3>
-                        <p>
-                            <ul>
-                                <li>Evaluation of ML and DL models for DDoS attacks<li>
-                                <li>Real-world data collected for evaluation</li>
-                            </ul>
-                        </p>
-                        <a href="Final_Thesis_Danilo-29.pdf">Project Paper</a>
-                    </div>
-                </div>
-                
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/antiddos.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Anti-DDoS Script</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using <b>Shell and iptables</b></li>
-                                <li>Effectively mitigated <b>30Gbit/s attacks</b> for a private client</li>
-                                <li>Updated in November 2024 with enhanced filtering rules</li>
-                            </ul>
-                        </p>
-                        <a href="https://github.com/dnllzc/MultiScriptByDaLaZ/blob/master/MultiScriptByDaLaZ">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/miis.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Management of Internet Infrastructures and Services Projects</h3>
-                        <p>
-                            <ul>
-                                <li><b>Project 1:</b> Configured DHCP, DNS, Mail, LDAP servers on Debian</li>
-                                <li><b>Project 2:</b> HAProxy load balancing with Keepalived and Zabbix monitoring</li>
-                            </ul>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/its.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>IT Security Projects</h3>
-                        <p>
-                            <ul>
-                                <li><b>Project 1:</b> Secure remote access using OpenVPN (Road Warrior)</li>
-                                <li><b>Project 2:</b> Network filtering with NFTables and Suricata IDS</li>
-                                <li><b>Project 3:</b> Keycloak SSO with brute-force detection</li>
-                            </ul>
-                        </p>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/dos2.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>DoS Detection</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using <b>Java and Shell</b></li>
-                                <li>Filtered packets with tcpdump and analyzed using Bollinger Bands</li>
-                                <li>Class project with complete threat detection pipeline</li>
-                            </ul>
-                        </p>
-                        <a href="https://github.com/dnllzc/dos-protection/">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/duxymusic.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Python Flask Booking System</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using <b>Python Flask, MySQL</b></li>
-                                <li>DJ booking platform with Google Calendar API integration</li>
-                                <li>Live at <a href="https://duxymusic.com">duxymusic.com</a></li>
-                            </ul>
-                        </p>
-                        <a href="https://duxymusic.com">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/gd.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Unity Multiplayer Game - Shifting Tides</h3>
-                        <p>
-                            <ul>
-                                <li>Group project for Game Design course (Erasmus)</li>
-                                <li>Used Unity, Unity Multiplay, and Netcode for GameObjects</li>
-                                <li>Developed card-based mechanics and real-time interaction system</a></li>
-                            </ul>
-                        </p>
-                        <a href="https://github.com/cupetre/ShiftingTides2">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/dutch.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Dutch AR Game</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using <b>Unity, Vuforia Engine and C#</b></li>
-                                <li>This project was developed for a class project</li>
-                            </ul>
-                        </p>
-                        <a href="https://gitlab.com/dnllzc/dutchcardgamear">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/elhm(1).png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Elevator and Hangman simulators</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using C</li>
-                                <li>Program that simulates elevator and the Hangman game</li>
-                                <li>These programs were developed for a class project</li>
-                            </ul>
-                        </p>
-                        <a href="https://github.com/dnllzc/C">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/moreless.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>More or less, less is more</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using Java</li>
-                                <li>This program was developed for a class project</li>
-                            </ul>
-                        </p>
-                        <a href="https://github.com/dnllzc/Java">View Project</a>
-                    </div>
-                </div>
-                
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/pravazena.png" />
-                    </div>
-                    <div class="project-info">
-                        <h3>WordPress Website</h3>
-                        <p>
-                            <ul>
-                                <li>Developed using <b>WordPress</b></li>
-                                <li>This website was developed for the humanitarian association</li>
-                                <li>Optimized with WPCache, improved security with WPSecurity</li>
-                            </ul>
-                        </p>
-                        <a href="https://duxymusic.com">View Project</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #projects -->
-
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form action="https://formspree.io/f/xknabjzy" method="POST">
-                <label>
-                    Your email:
-                    <input type="email" name="email" required>
-                </label>
-                <label>
-                    Your message:
-                    <textarea name="message"></textarea>
-                </label>
-                <button type="submit">Send</button>
-            </form>
-        </div>
-    </div>
-    <!-- End #contact -->
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>Copyright &copy; <span id="current-year">2024</span> Danilo Lazić</p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/dnllzc" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/danilo-lazi%C4%87-337051267/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.facebook.com/dalazzz" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://twitter.com/dnllzc" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+    }));
+  </script>
 </body>
 </html>
